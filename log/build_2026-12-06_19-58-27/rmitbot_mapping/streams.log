@@ -1,0 +1,43 @@
+[0.008s] Invoking command in '/home/sok/navsim/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/navsim/src/rmitbot_mapping -DCMAKE_INSTALL_PREFIX=/home/sok/navsim/install/rmitbot_mapping
+[0.116s] -- The C compiler identification is GNU 13.3.0
+[0.187s] -- The CXX compiler identification is GNU 13.3.0
+[0.199s] -- Detecting C compiler ABI info
+[0.262s] -- Detecting C compiler ABI info - done
+[0.270s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.270s] -- Detecting C compile features
+[0.271s] -- Detecting C compile features - done
+[0.276s] -- Detecting CXX compiler ABI info
+[0.336s] -- Detecting CXX compiler ABI info - done
+[0.344s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.344s] -- Detecting CXX compile features
+[0.344s] -- Detecting CXX compile features - done
+[0.347s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.450s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.558s] -- Configuring done (0.5s)
+[0.560s] -- Generating done (0.0s)
+[0.561s] -- Build files have been written to: /home/sok/navsim/build/rmitbot_mapping
+[0.564s] Invoked command in '/home/sok/navsim/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/navsim/src/rmitbot_mapping -DCMAKE_INSTALL_PREFIX=/home/sok/navsim/install/rmitbot_mapping
+[0.565s] Invoking command in '/home/sok/navsim/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/navsim/build/rmitbot_mapping -- -j32 -l32
+[0.596s] Invoked command in '/home/sok/navsim/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/navsim/build/rmitbot_mapping -- -j32 -l32
+[0.597s] Invoking command in '/home/sok/navsim/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/navsim/build/rmitbot_mapping
+[0.605s] -- Install configuration: ""
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/launch
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/launch/mapping.launch.py
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/config
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/config/slam.yaml
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/package_run_dependencies/rmitbot_mapping
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/parent_prefix_path/rmitbot_mapping
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.sh
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.dsv
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.sh
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.dsv
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.bash
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.sh
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.zsh
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.dsv
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/package.dsv
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/packages/rmitbot_mapping
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig.cmake
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig-version.cmake
+[0.605s] -- Installing: /home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/package.xml
+[0.605s] Invoked command in '/home/sok/navsim/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/navsim/build/rmitbot_mapping

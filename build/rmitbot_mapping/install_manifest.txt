@@ -1,0 +1,17 @@
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/launch/mapping.launch.py
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/config/slam.yaml
+/home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/package_run_dependencies/rmitbot_mapping
+/home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/parent_prefix_path/rmitbot_mapping
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.sh
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.dsv
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.sh
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.dsv
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.bash
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.sh
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.zsh
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.dsv
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/package.dsv
+/home/sok/navsim/install/rmitbot_mapping/share/ament_index/resource_index/packages/rmitbot_mapping
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig.cmake
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig-version.cmake
+/home/sok/navsim/install/rmitbot_mapping/share/rmitbot_mapping/package.xml
