@@ -5,7 +5,7 @@
   <joint name="base_joint" type="fixed">
     <parent link="base_footprint" />
     <child link="base_link" />
-    <origin xyz="0 0 0.05" rpy="0 0 0" />
+    <origin xyz="0 0 0.05" rpy="1.5708 0 0" />
   </joint>
 
 <!-- Base link -->
@@ -20,6 +20,9 @@
         <mesh
           filename="package://rmitbot_description/meshes/base_link.dae" />
       </geometry>
+      <material name="dark_red">
+        <color rgba="0.5 0.0 0.0 1.0" />
+      </material>
     </visual>
     <collision>
       <origin
@@ -181,6 +184,9 @@
         <mesh
           filename="package://rmitbot_description/meshes/laser_link.dae" />
       </geometry>
+      <material name="dark_grey">
+        <color rgba="0.2 0.2 0.2 1.0" />
+      </material>
     </visual>
     <collision>
       <origin
@@ -214,6 +220,9 @@
         <mesh
           filename="package://rmitbot_description/meshes/imu_link.dae" />
       </geometry>
+      <material name="dark_grey">
+        <color rgba="0.2 0.2 0.2 1.0" />
+      </material>
     </visual>
     <inertial>
       <origin
@@ -272,7 +281,7 @@
       xyz="0 -1 0" />
   </joint>
   <joint
-    name="base_link_to_laser_link"
+    name="laser_joint"
     type="fixed">
     <parent
       link="base_link" />
@@ -280,10 +289,10 @@
       link="laser_link" />
     <origin
       xyz="0 0.097 0.1605"
-      rpy="0 0 0" />
+      rpy="-1.5708 0 0" />
   </joint>
   <joint
-    name="base_link_to_imu_link"
+    name="imu_joint"
     type="fixed">
     <parent
       link="base_link" />
@@ -291,6 +300,6 @@
       link="imu_link" />
     <origin
       xyz="-0.07723 0.0215 0.00155"
-      rpy="0 0 0" />
+      rpy="-1.5708 0 0" />
   </joint>
 </robot>
